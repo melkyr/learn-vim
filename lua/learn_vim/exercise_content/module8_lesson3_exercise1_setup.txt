@@ -4,4 +4,4 @@
 " ---------------------------------------------
 
 YANK this word.
-Paste here:]
+Paste here:

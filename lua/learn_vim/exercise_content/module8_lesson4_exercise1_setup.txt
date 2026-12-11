@@ -4,4 +4,4 @@
 " ---------------------------------------------
 
 Insert text here:
-Paste last inserted text here:]
+Paste last inserted text here:

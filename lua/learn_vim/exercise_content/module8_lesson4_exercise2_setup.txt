@@ -5,4 +5,4 @@
 
 YANKED word.
 DELETE this line.
-Paste yanked text here:]
+Paste yanked text here:

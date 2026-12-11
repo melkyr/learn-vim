@@ -5,4 +5,4 @@
 
 YANKED word.
 DELETE this word.
-Paste here:]
+Paste here:

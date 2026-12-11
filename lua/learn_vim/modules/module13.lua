@@ -74,7 +74,7 @@ Let's practice with sentences and paragraphs. Remember to use `:LearnVim exc` to
                 instruction = "In this text snippet, place your cursor anywhere on the first sentence and use `cis` to change the inner sentence. Type 'This is the new first sentence.' and press `<Esc>`. Type `:LearnVim exc` to check.",
                 type = "insert_text", -- Check buffer content
                 setup_text = Utils.read_file_content("lua/learn_vim/exercise_content/module13_lesson2_exercise1_setup.txt"),
-                start_cursor = {5, 10}, -- Cursor on 'h' of 'the'
+                start_cursor = {6, 10}, -- Cursor on 'h' of 'the'
                 validation = {
                     type = 'check_buffer_content',
                     target_content = Utils.read_file_content("lua/learn_vim/exercise_content/module13_lesson2_exercise1_target.txt")
@@ -85,7 +85,7 @@ Let's practice with sentences and paragraphs. Remember to use `:LearnVim exc` to
                 instruction = "In this text snippet, place your cursor anywhere on the first paragraph and use `dap` to delete around the paragraph. Type `:LearnVim exc` to check.",
                 type = "insert_text", -- Check buffer content
                 setup_text = Utils.read_file_content("lua/learn_vim/exercise_content/module13_lesson2_exercise2_setup.txt"),
-                start_cursor = {5, 5}, -- Cursor on 's' of 'This'
+                start_cursor = {6, 5}, -- Cursor on 's' of 'This'
                 validation = {
                     type = 'check_buffer_content',
                     target_content = Utils.read_file_content("lua/learn_vim/exercise_content/module13_lesson2_exercise2_target.txt")
