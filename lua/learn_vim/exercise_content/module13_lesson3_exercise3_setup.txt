@@ -3,4 +3,4 @@
 " Use `:LearnVim exc` to check, `:LearnVim exr` to reset.
 " ---------------------------------------------
 my_string = 'Yank this content'
-Paste here:]
+Paste here:

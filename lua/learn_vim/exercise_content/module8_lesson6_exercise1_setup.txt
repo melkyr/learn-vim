@@ -4,4 +4,4 @@
 " ---------------------------------------------
 
 CLIPBOARD text.
-Paste from clipboard here:]
+Paste from clipboard here:
